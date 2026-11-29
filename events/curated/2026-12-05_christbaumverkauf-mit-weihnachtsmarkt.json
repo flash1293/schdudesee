@@ -1,0 +1,22 @@
+{
+  "title": "Christbaumverkauf mit Weihnachtsmarkt",
+  "date_start": "2026-12-05",
+  "date_end": "2026-12-05",
+  "time_raw": "10:00",
+  "location": "FV Viktoria Ubstadt",
+  "organizer": "",
+  "description": "Beim Christbaumverkauf des FV Ubstadt mit Weihnachtsmarkt werden Hausmacher Dosenwurst, hausgemachter Schinken, Geschenkpräsente und hausgemachte Bratwürste angeboten. Veranstalter: FV Viktoria Ubstadt Auf einen Blick Veranstaltung: Christbaumverkauf mit Weihnachtsmarkt Zeit: 05.12.2026 10:00 Uhr Ort: FV Viktoria Ubstadt, Kolpingstraße 27, 76698 Ubstadt",
+  "event_url": "https://landfunker.de/veranstaltung/christbaumverkauf-mit-weihnachtsmarkt/",
+  "sources": [
+    "clubs_batch_all",
+    "https://landfunker.de/terminkalender-events-veranstaltungen-bruchsal-bretten-kraichtal-waghaeusel-philippsburg-noerdl-lkr-karlsruhe"
+  ],
+  "tags": [
+    "Fest",
+    "Friedrichstal",
+    "Markt"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
