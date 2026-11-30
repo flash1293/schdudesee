@@ -1,0 +1,21 @@
+{
+  "title": "Weihnachtsmarkt ASV Hagsfeld",
+  "date_start": "2026-12-12",
+  "date_end": "2026-12-13",
+  "time_raw": "00:00",
+  "location": "ASV Hagsfeld",
+  "organizer": "Bürgerkommission Hagsfeld e.V.",
+  "description": "",
+  "event_url": "https://www.hagsfeld.de/termine/weihnachtsmarkt-asv-hagsfeld-2",
+  "sources": [
+    "https://www.hagsfeld.de/termine"
+  ],
+  "tags": [
+    "Fest",
+    "Markt",
+    "Hagsfeld"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
