@@ -1,17 +1,17 @@
 {
-  "title": "Adventskonzert",
-  "date_start": "2026-12-06",
+  "title": "Abendmahlsgottesdienst",
+  "date_start": "2027-05-01",
   "date_end": null,
-  "time_raw": "18:30",
+  "time_raw": "18:00",
   "location": "ev. Kirche",
   "organizer": "Evangelische Kirchengemeinde Friedrichstal",
   "description": "",
-  "event_url": "https://www.ekistuwei.de/gemeinden/kirchengemeinde-friedrichstal-3/terminkalender/detail/termin/id/1126280-adventskonzert/?vt=1&cb-id=224127",
+  "event_url": "https://www.ekistuwei.de/gemeinden/kirchengemeinde-friedrichstal-3/terminkalender/detail/termin/id/1097420-abendmahlsgottesdienst/?vt=1&cb-id=224127",
   "sources": [
     "https://www.ekistuwei.de/termine-und-nachrichten"
   ],
   "tags": [
-    "Musik",
+    "Kirche",
     "Friedrichstal"
   ],
   "recurring_group_id": null,

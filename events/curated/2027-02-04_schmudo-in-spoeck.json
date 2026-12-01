@@ -1,0 +1,20 @@
+{
+  "title": "Schmudo in Spöck",
+  "date_start": "2027-02-04",
+  "date_end": "2027-02-04",
+  "time_raw": "19:01",
+  "location": "Spechaahalle Spöck",
+  "organizer": "Handballverein Stutensee e.V.",
+  "description": "Der HVS knüpft an die legendären Handball- Schmudos in Blalo an.",
+  "event_url": "https://www.meinstutensee.de/veranstaltungen/schmudo-in-spoeck/",
+  "sources": [
+    "https://meinstutensee.de/termine/"
+  ],
+  "tags": [
+    "Sport",
+    "Spöck"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

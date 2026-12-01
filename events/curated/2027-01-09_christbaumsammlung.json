@@ -8,6 +8,7 @@
   "description": "Datum\n09.01.2027\nUhrzeit\n08:00 Uhr bis 15:00 Uhr\nVeranstalter\nCVJM Weingarten\n\nGemeinde Weingarten (Baden)\nMarktplatz 2\n76356 Weingarten (Baden)\nTelefonnummer:\n07244 70 20-0\nFaxnummer:\n07244 70 20-50\ngemeinde(@)weingarten-baden.de",
   "event_url": "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen/1005/christbaumsammlung",
   "sources": [
+    "https://stutensee.de/Veranstaltungen",
     "https://www.weingarten-baden.de/freizeit-tourismus/veranstaltungen"
   ],
   "tags": [

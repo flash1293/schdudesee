@@ -1,0 +1,22 @@
+{
+  "title": "Hähnchenfest",
+  "date_start": "2027-05-01",
+  "date_end": null,
+  "time_raw": "",
+  "location": "Veranstaltungsort:\n\t\tEggensteinerstr. 159 Blankenloch",
+  "organizer": "Verein der Hundefreunde Stutensee e.V.",
+  "description": "",
+  "event_url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2981",
+  "sources": [
+    "https://stutensee.de/Veranstaltungen"
+  ],
+  "tags": [
+    "Fest",
+    "Essen",
+    "Blankenloch",
+    "Eggenstein"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

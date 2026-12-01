@@ -1,0 +1,20 @@
+{
+  "title": "Herbschdfeschd",
+  "date_start": "2027-09-25",
+  "date_end": null,
+  "time_raw": "",
+  "location": "Veranstaltungsort:\n\t\tSpechaahalle Spöck",
+  "organizer": "Junge Union Stutensee-Weingarten",
+  "description": "",
+  "event_url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3030",
+  "sources": [
+    "https://stutensee.de/Veranstaltungen"
+  ],
+  "tags": [
+    "Spöck",
+    "Weingarten"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
