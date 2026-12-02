@@ -1,0 +1,20 @@
+{
+  "title": "Hoffest",
+  "date_start": "2027-10-03",
+  "date_end": null,
+  "time_raw": "",
+  "location": "Veranstaltungsort:\n\t\tHof der &quot;Alten Schule&quot; Spöck",
+  "organizer": "Musikverein &quot;Harmonie&quot; 1920 Spöck e.V.",
+  "description": "",
+  "event_url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=3033",
+  "sources": [
+    "https://stutensee.de/Veranstaltungen"
+  ],
+  "tags": [
+    "Fest",
+    "Spöck"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

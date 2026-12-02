@@ -1,0 +1,22 @@
+{
+  "title": "Weihnachtskonzert Liederkranz Spöck",
+  "date_start": "2026-12-13",
+  "date_end": "2026-12-13",
+  "time_raw": "17:00",
+  "location": "Evang. Kirche Spöck",
+  "organizer": "Gesangverein Liederkranz Spöck 1900 e.V.",
+  "description": "Der Gesangverein Liederkranz Spöck veranstaltet ein Weihnachtskonzert. Es treten der Rhythmus-Chor, Frauenchor, Männerchor, Gemischter Chor und ein Bläserensemble (Guggenmusik) auf. Die musikalische Leitung haben Ruth Engelhardt und Matthias Widmaier, am Klavier begleitet Fabian Ringlage. Eintritt / Kosten: Eintritt frei",
+  "event_url": "https://www.meinstutensee.de/veranstaltungen/weihnachtskonzert-liederkranz-spoeck/",
+  "sources": [
+    "clubs_batch_all",
+    "https://meinstutensee.de/termine/"
+  ],
+  "tags": [
+    "Kirche",
+    "Musik",
+    "Spöck"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
