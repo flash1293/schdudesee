@@ -1,0 +1,21 @@
+{
+  "title": "Spieleabend",
+  "date_start": "2027-01-15",
+  "date_end": "2027-01-15",
+  "time_raw": "19:00",
+  "location": "Begegnungszentrum Regenbogen Spöck",
+  "organizer": "KulturRaum Regenbogen",
+  "description": "Verschiedene Brett-, Karten- und Würfelspiele warten auf die Besucher! Gerne dürfen auch eigene Spiele mitgebracht werden. Keine Anmeldung notwendig – einfach vorbeikommen!",
+  "event_url": "https://www.meinstutensee.de/veranstaltungen/spieleabend/",
+  "sources": [
+    "https://meinstutensee.de/termine/"
+  ],
+  "tags": [
+    "Kinder",
+    "Treff",
+    "Spöck"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
