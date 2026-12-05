@@ -8,12 +8,13 @@
   "description": "Verschiedene Brett-, Karten- und Würfelspiele warten auf die Besucher! Gerne dürfen auch eigene Spiele mitgebracht werden. Keine Anmeldung notwendig – einfach vorbeikommen!",
   "event_url": "https://www.meinstutensee.de/veranstaltungen/spieleabend/",
   "sources": [
-    "https://meinstutensee.de/termine/"
+    "https://meinstutensee.de/termine/",
+    "https://stutensee.de/Veranstaltungen"
   ],
   "tags": [
     "Kinder",
-    "Treff",
-    "Spöck"
+    "Spöck",
+    "Treff"
   ],
   "recurring_group_id": null,
   "is_passed": 0,
