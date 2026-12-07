@@ -6,7 +6,7 @@
   "location": "Lutherkirche Bruchsal, Luisenstraße 6, 76646 Bruchsal",
   "organizer": "Polizeichor Bruchsal e. V.",
   "description": "Der Polizeichor Bruchsal gibt am Sonntag, 6. Dezember 2026 um 17 Uhr in der Lutherkirche Bruchsal ein Adventskonzert zum Vorfreuen, Zuhören und Mitsingen.",
-  "event_url": "https://www.bruchsal.de/site/Bruchsal-Internet-2023/node/4614028/zmdetail_9613402/index.html?nodeID=9613402",
+  "event_url": "https://www.bruchsal.de/site/Bruchsal-Internet-2023/node/4614028/zmdetail_9613402/AdventskonzertWegezumLicht.html?nodeID=9613402",
   "sources": [
     "https://www.bruchsal.de/erleben/freizeit/veranstaltungen"
   ],
@@ -15,6 +15,6 @@
     "Bruchsal"
   ],
   "recurring_group_id": null,
-  "is_passed": 0,
+  "is_passed": 1,
   "featured": 0
 }
