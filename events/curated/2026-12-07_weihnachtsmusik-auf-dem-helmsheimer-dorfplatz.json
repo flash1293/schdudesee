@@ -6,7 +6,7 @@
   "location": "Dorfplatz Helmsheim, Dorfplatz, 76646 Bruchsal",
   "organizer": "Musikverein Helmsheim e. V.",
   "description": "Der Musikverein Helmsheim e. V. lädt das vierte Jahr in Folge zu einem kleinen weihnachtlichen Konzert.",
-  "event_url": "https://www.bruchsal.de/site/Bruchsal-Internet-2023/node/4614028/zmdetail_9252352/index.html?nodeID=9252352",
+  "event_url": "https://www.bruchsal.de/site/Bruchsal-Internet-2023/node/4614028/zmdetail_9252352/WeihnachtsmusikaufdemHelmsheimerDorfplatz.html?nodeID=9252352",
   "sources": [
     "https://landfunker.de/terminkalender-events-veranstaltungen-bruchsal-bretten-kraichtal-waghaeusel-philippsburg-noerdl-lkr-karlsruhe",
     "https://www.bruchsal.de/erleben/freizeit/veranstaltungen"
@@ -16,6 +16,6 @@
     "Kinder"
   ],
   "recurring_group_id": null,
-  "is_passed": 0,
+  "is_passed": 1,
   "featured": 0
 }
