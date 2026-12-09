@@ -1,0 +1,20 @@
+{
+  "title": "Christbaum-Sammlung",
+  "date_start": "2027-01-09",
+  "date_end": "2027-01-09",
+  "time_raw": "09:00",
+  "location": "Karlsdorf-Neuthard",
+  "organizer": "Jugendfeuerwehr Karlsdorf-Neuthard",
+  "description": "",
+  "event_url": "https://www.karlsdorf-neuthard.de/eventcalendar?calendar=1&action=view_event&event_id=555",
+  "sources": [
+    "https://www.karlsdorf-neuthard.de/eventcalendar"
+  ],
+  "tags": [
+    "Natur",
+    "Neuthard"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

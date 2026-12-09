@@ -1,0 +1,20 @@
+{
+  "title": "Folk-Konzert mit Andy Lang",
+  "date_start": "2027-01-05",
+  "date_end": "2027-01-05",
+  "time_raw": "19:00",
+  "location": "Epiphanis Gemeindehaus Neuthard",
+  "organizer": "Evangelische Pfarrgemeinde Karlsdorf-Neuthard & Paul Gerhardt",
+  "description": "",
+  "event_url": "https://www.karlsdorf-neuthard.de/eventcalendar?calendar=1&action=view_event&event_id=552",
+  "sources": [
+    "https://www.karlsdorf-neuthard.de/eventcalendar"
+  ],
+  "tags": [
+    "Musik",
+    "Neuthard"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

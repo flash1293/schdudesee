@@ -1,0 +1,20 @@
+{
+  "title": "Vorverkauf - Prunksitzung",
+  "date_start": "2027-01-16",
+  "date_end": "2027-01-16",
+  "time_raw": "14:00",
+  "location": "Haus der Harmonika",
+  "organizer": "Harmonika-Club Karlsdorf-Neuthard",
+  "description": "",
+  "event_url": "https://www.karlsdorf-neuthard.de/eventcalendar?calendar=1&action=view_event&event_id=561",
+  "sources": [
+    "https://www.karlsdorf-neuthard.de/eventcalendar"
+  ],
+  "tags": [
+    "Kultur",
+    "Neuthard"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
