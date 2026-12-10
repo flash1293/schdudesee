@@ -8,7 +8,8 @@
   "description": "Einladung zum After-Work-Weihnachts-Special. Die Veranstaltung ist offen für alle; eine Anmeldung ist nicht nötig. Veranstalter: HubWerk01 Auf einen Blick Veranstaltung: Connect 01: Weihnachts-Special Zeit: 17.12.2026 17:00 Uhr Ort: HubWerk01, Werner-von-Siemens-Straße 2-6, Gebäude 5137c, 76646 Bruchsal",
   "event_url": "https://landfunker.de/veranstaltung/connect-01-weihnachts-special/",
   "sources": [
-    "https://landfunker.de/terminkalender-events-veranstaltungen-bruchsal-bretten-kraichtal-waghaeusel-philippsburg-noerdl-lkr-karlsruhe"
+    "https://landfunker.de/terminkalender-events-veranstaltungen-bruchsal-bretten-kraichtal-waghaeusel-philippsburg-noerdl-lkr-karlsruhe",
+    "https://www.bruchsal.de/erleben/freizeit/veranstaltungen"
   ],
   "tags": [],
   "recurring_group_id": null,
