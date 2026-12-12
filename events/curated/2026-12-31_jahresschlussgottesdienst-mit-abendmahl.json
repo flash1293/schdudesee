@@ -1,0 +1,19 @@
+{
+  "title": "Jahresschlussgottesdienst mit Abendmahl",
+  "date_start": "2026-12-31",
+  "date_end": "2026-12-31",
+  "time_raw": "16:30",
+  "location": "Ev. Kirche Graben",
+  "organizer": "CVJM Graben-Neudorf",
+  "description": "",
+  "event_url": "https://www.cvjm-graben-neudorf.de/eventcalendar",
+  "sources": [
+    "https://www.cvjm-graben-neudorf.de/eventcalendar"
+  ],
+  "tags": [
+    "Kirche"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
