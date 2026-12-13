@@ -1,0 +1,19 @@
+{
+  "title": "Kurzfilme zur Geschichte Büchigs",
+  "date_start": "2027-01-15",
+  "date_end": null,
+  "time_raw": "",
+  "location": "Filmeabend",
+  "organizer": "Büchig(er)leben",
+  "description": "",
+  "event_url": "https://www.buechigerleben.de/",
+  "sources": [
+    "https://www.buechigerleben.de/"
+  ],
+  "tags": [
+    "Büchig"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
