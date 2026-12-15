@@ -2,11 +2,11 @@
   "title": "Der kleine Weihnachtsmann (ab 4 Jahren)",
   "date_start": "2026-12-14",
   "date_end": "2026-12-14",
-  "time_raw": "09:30",
+  "time_raw": "11:00",
   "location": "marotte Theater",
   "organizer": "marotte Theater",
   "description": "Der kleine Weihnachtsmann freut sich darauf, den Kindern Geschenke zu bringen. Doch die großen Weihnachtsmänner wollen ihn nicht mitnehmen. Da entdeckt er, wer sich ganz besonders über seinen Besuch freut.",
-  "event_url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-5",
+  "event_url": "https://kalender.karlsruhe.de/db/termine/theater/der_kleine_weihnachtsmann_ab_4_jahren-6",
   "sources": [
     "https://kalender.karlsruhe.de"
   ],
@@ -15,6 +15,6 @@
     "Theater"
   ],
   "recurring_group_id": null,
-  "is_passed": 0,
+  "is_passed": 1,
   "featured": 0
 }
