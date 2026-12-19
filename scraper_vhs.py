@@ -11,9 +11,10 @@ Structure:
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from urllib.parse import urljoin
 
+import os
 import requests
 from bs4 import BeautifulSoup
 
@@ -215,8 +216,12 @@ def parse_detail_page(html: str, base_data: dict) -> dict:
 def fetch_url(url: str, session: requests.Session = None) -> str | None:
     if session is None:
         session = requests.Session()
+    # The sandbox's outbound gateway re-signs TLS certificates with its own
+    # local CA, which certifi's default bundle does not trust. Trust the
+    # gateway CA when it is present.
+    ca_path = "/usr/local/share/ca-certificates/onecli-gateway-ca.crt"
     try:
-        resp = session.get(url, timeout=30)
+        resp = session.get(url, timeout=30, verify=ca_path if os.path.exists(ca_path) else True)
         resp.raise_for_status()
         return resp.text
     except Exception as e:
@@ -234,9 +239,13 @@ def detect_district(location: str | None) -> str | None:
 
 def scrape_vhs(start_date: str | None = None, end_date: str | None = None) -> dict:
     if start_date is None:
-        start_date = "01.01.2026"
+        # Rolling window: the VHS program switches to the next year as soon as
+        # the new catalogue is published, so hardcoding a calendar year makes
+        # the search come up empty shortly before/after the switch.
+        today = date.today()
+        start_date = (today - timedelta(days=14)).strftime("%d.%m.%Y")
     if end_date is None:
-        end_date = "31.12.2026"
+        end_date = (date.today() + timedelta(days=500)).strftime("%d.%m.%Y")
 
     search_urls = build_search_urls(start_date, end_date)
     session = requests.Session()
@@ -309,7 +318,7 @@ def scrape_vhs(start_date: str | None = None, end_date: str | None = None) -> di
 
 
 if __name__ == "__main__":
-    result = scrape_vhs("01.01.2026", "31.12.2026")
+    result = scrape_vhs()
     print(f"Found {len(result['events'])} events from VHS Stutensee")
     for e in result["events"][:5]:
         print(f"  - {e['title']} | {e['date_start']} | {e['location']} | {e['time_raw']}")
