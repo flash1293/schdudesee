@@ -1,0 +1,20 @@
+{
+  "title": "Neujahrskonzert",
+  "date_start": "2027-01-01",
+  "date_end": "2027-01-01",
+  "time_raw": "18:00",
+  "location": "Badisches Staatstheater, Großes Haus",
+  "organizer": "Badisches Staatstheater Karlsruhe",
+  "description": "Seit über 100 Jahren ist der New Yorker Broadway die Top-Adresse für Musicalshows, Hits und beste Unterhaltung. Für einen ausgelassenen Start in das Neue Jahr präsentieren die Badische Staatskapelle unter der Leitung von Johannes Willig sowie mit Martha Eason und Kihun Yoon aus dem Opernensemble schwungvolle Orchestermusik und Songs des „Goldenen Zeitalters des Broadways“ von Richard Rodgers, Kurt Weill und Leonard Bernstein.",
+  "event_url": "https://kalender.karlsruhe.de/db/termine/theater/neujahrskonzert",
+  "sources": [
+    "https://kalender.karlsruhe.de"
+  ],
+  "tags": [
+    "Karlsruhe-Innenstadt",
+    "Theater"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}

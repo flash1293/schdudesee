@@ -1,0 +1,21 @@
+{
+  "title": "Seniorenfasching",
+  "date_start": "2027-02-04",
+  "date_end": "2027-02-04",
+  "time_raw": "14:01",
+  "location": "Thomas-Morus-Heim",
+  "organizer": "Altenwerk Karlsdorf",
+  "description": "",
+  "event_url": "https://www.karlsdorf-neuthard.de/eventcalendar?calendar=1&action=view_event&event_id=584",
+  "sources": [
+    "https://www.karlsdorf-neuthard.de/eventcalendar"
+  ],
+  "tags": [
+    "Kultur",
+    "Senioren",
+    "Neuthard"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
