@@ -1,0 +1,22 @@
+{
+  "title": "Weihnachtsbaumabholaktion",
+  "date_start": "2027-01-09",
+  "date_end": null,
+  "time_raw": "ab 09:00 Uhr",
+  "location": "",
+  "organizer": "CVJM Blankenloch-Büchig e.V.",
+  "description": "",
+  "event_url": "https://www.stutensee.de/de/Aktuelles/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=2146",
+  "sources": [
+    "https://stutensee.de/Veranstaltungen"
+  ],
+  "tags": [
+    "Natur",
+    "Kirche",
+    "Blankenloch",
+    "Büchig"
+  ],
+  "recurring_group_id": null,
+  "is_passed": 0,
+  "featured": 0
+}
